@@ -1,0 +1,34 @@
+{
+  "name": "suman-tiles-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "tsx watch src/server.js",
+    "postinstall": "prisma generate",
+    "seed:complements": "node src/scripts/seedComplementaryProducts.js",
+    "seed:demo-stock": "node src/scripts/seedDemoBranchInventory.js",
+    "check": "node --check src/server.js && node --check src/graph/index.js && node --check src/routes/graphChat.js && node --check src/agents/groq.js && node --check src/agents/supervisor/supervisor.node.js && node --check src/agents/design/design.node.js && node --check src/agents/quantity/quantity.node.js && node --check src/agents/order/order.node.js && node --check src/agents/procurement/procurement.node.js && node --check src/services/ai/product.service.js && node --check src/services/ai/inventory.service.js && node --check src/services/ai/pricing.service.js && node --check src/services/ai/quotation.service.js && node --check src/services/ai/order.service.js && node --check src/services/ai/procurement.service.js && node --check src/agents/support/support.node.js && node --check src/agents/marketing/marketing.node.js && node --check src/routes/marketing.js && node --check src/routes/visualization.js && node --check src/services/emailService.js"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "google-auth-library": "^9.14.0",
+    "groq-sdk": "latest",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.10.1",
+    "pg": "^8.23.1",
+    "prisma": "^7.10.1",
+    "razorpay": "^2.9.8",
+    "zod": "^3.25.76",
+    "@langchain/langgraph": "^1.7.5",
+    "@langchain/langgraph-checkpoint-postgres": "^1.1.4",
+    "@langchain/core": "^1.5.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}

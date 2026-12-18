@@ -1,0 +1,6 @@
+ALTER TABLE "Product"
+  ADD COLUMN "productType" TEXT NOT NULL DEFAULT 'TILE',
+  ADD COLUMN "unitLabel" TEXT NOT NULL DEFAULT 'box',
+  ADD COLUMN "unitPrice" DOUBLE PRECISION,
+  ADD COLUMN "recommendationTags" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[],
+  ADD COLUMN "compatibleCategories" TEXT[] NOT NULL DEFAULT ARRAY[]::TEXT[];
